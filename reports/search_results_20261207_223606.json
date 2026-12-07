@@ -1,0 +1,272 @@
+{
+  "project": "AVAHRUS Semantic Search",
+  "observed": true,
+  "executed_at": "2026-12-07T22:36:06+03:00",
+  "embedding": {
+    "provider": "openai",
+    "model": "text-embedding-3-small",
+    "dimension": 1536
+  },
+  "pinecone": {
+    "index_name": "avahrus-knowledge",
+    "namespace": "vpg02",
+    "metric": "cosine",
+    "confirmed_records": 30
+  },
+  "control_query_count": 5,
+  "queries": [
+    {
+      "id": "query-001",
+      "query": "Как научить нейросеть отвечать по внутренним инструкциям компании?",
+      "expected_category": "rag",
+      "expected_ids": [
+        "rag-001",
+        "rag-004"
+      ],
+      "returned_ids": [
+        "rag-004",
+        "assistant-004",
+        "rag-001"
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "id": "rag-004",
+          "score": 0.43321925,
+          "category": "rag",
+          "text": "Корпоративный AI-ассистент может использовать внутренние регламенты и инструкции в качестве источника знаний."
+        },
+        {
+          "rank": 2,
+          "id": "assistant-004",
+          "score": 0.32757798,
+          "category": "assistant",
+          "text": "Чат-бот может передавать сложные обращения специалисту, если не способен самостоятельно решить проблему."
+        },
+        {
+          "rank": 3,
+          "id": "rag-001",
+          "score": 0.32605976,
+          "category": "rag",
+          "text": "RAG позволяет языковой модели получать актуальную информацию из корпоративной базы знаний."
+        }
+      ],
+      "evaluation": {
+        "top1_category_match": true,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "returned_count": 3,
+        "elapsed_seconds": 1.05333520800923,
+        "error": null
+      }
+    },
+    {
+      "id": "query-002",
+      "query": "Как избавиться от ежедневных повторяющихся операций?",
+      "expected_category": "automation",
+      "expected_ids": [
+        "automation-001",
+        "automation-004"
+      ],
+      "returned_ids": [
+        "automation-001",
+        "automation-003",
+        "automation-004"
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "id": "automation-001",
+          "score": 0.5202506,
+          "category": "automation",
+          "text": "Автоматизация повторяющихся операций освобождает сотрудников от рутинной ручной работы."
+        },
+        {
+          "rank": 2,
+          "id": "automation-003",
+          "score": 0.31991166,
+          "category": "automation",
+          "text": "Автоматическая обработка входящих заявок помогает сократить время их регистрации и распределения."
+        },
+        {
+          "rank": 3,
+          "id": "automation-004",
+          "score": 0.3178661,
+          "category": "automation",
+          "text": "Роботизация бизнес-процессов уменьшает количество ошибок при переносе информации между системами."
+        }
+      ],
+      "evaluation": {
+        "top1_category_match": true,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "returned_count": 3,
+        "elapsed_seconds": 0.7679754580021836,
+        "error": null
+      }
+    },
+    {
+      "id": "query-003",
+      "query": "Как организовать круглосуточное общение с клиентами?",
+      "expected_category": "assistant",
+      "expected_ids": [
+        "assistant-001"
+      ],
+      "returned_ids": [
+        "analytics-004",
+        "assistant-001",
+        "integration-003"
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "id": "analytics-004",
+          "score": 0.503862,
+          "category": "analytics",
+          "text": "Анализ истории обращений клиентов позволяет выявлять наиболее распространённые проблемы."
+        },
+        {
+          "rank": 2,
+          "id": "assistant-001",
+          "score": 0.45798182,
+          "category": "assistant",
+          "text": "Интеллектуальный чат-бот может консультировать клиентов круглосуточно без участия оператора."
+        },
+        {
+          "rank": 3,
+          "id": "integration-003",
+          "score": 0.40133175,
+          "category": "integration",
+          "text": "Интеграция CRM и системы документооборота помогает синхронизировать сведения о клиентах и договорах."
+        }
+      ],
+      "evaluation": {
+        "top1_category_match": false,
+        "hit_at_1": false,
+        "hit_at_3": true,
+        "reciprocal_rank": 0.5,
+        "returned_count": 3,
+        "elapsed_seconds": 0.5693112500011921,
+        "error": null
+      }
+    },
+    {
+      "id": "query-004",
+      "query": "Как наладить обмен информацией между разными программами?",
+      "expected_category": "integration",
+      "expected_ids": [
+        "integration-001",
+        "integration-004",
+        "integration-005"
+      ],
+      "returned_ids": [
+        "integration-005",
+        "integration-001",
+        "integration-004"
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "id": "integration-005",
+          "score": 0.57613385,
+          "category": "integration",
+          "text": "Очереди сообщений помогают организовать асинхронный обмен информацией между программными компонентами."
+        },
+        {
+          "rank": 2,
+          "id": "integration-001",
+          "score": 0.5695869,
+          "category": "integration",
+          "text": "API обеспечивает программное взаимодействие между различными информационными системами."
+        },
+        {
+          "rank": 3,
+          "id": "integration-004",
+          "score": 0.41768587,
+          "category": "integration",
+          "text": "REST API позволяет приложениям обмениваться структурированными данными через HTTP-запросы."
+        }
+      ],
+      "evaluation": {
+        "top1_category_match": true,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "returned_count": 3,
+        "elapsed_seconds": 0.7267733339976985,
+        "error": null
+      }
+    },
+    {
+      "id": "query-005",
+      "query": "Как автоматически извлекать информацию из договоров?",
+      "expected_category": "document",
+      "expected_ids": [
+        "document-001"
+      ],
+      "returned_ids": [
+        "document-001",
+        "integration-003",
+        "rag-004"
+      ],
+      "results": [
+        {
+          "rank": 1,
+          "id": "document-001",
+          "score": 0.62580544,
+          "category": "document",
+          "text": "Искусственный интеллект может извлекать реквизиты, суммы и даты из текстов договоров."
+        },
+        {
+          "rank": 2,
+          "id": "integration-003",
+          "score": 0.46931657,
+          "category": "integration",
+          "text": "Интеграция CRM и системы документооборота помогает синхронизировать сведения о клиентах и договорах."
+        },
+        {
+          "rank": 3,
+          "id": "rag-004",
+          "score": 0.41077477,
+          "category": "rag",
+          "text": "Корпоративный AI-ассистент может использовать внутренние регламенты и инструкции в качестве источника знаний."
+        }
+      ],
+      "evaluation": {
+        "top1_category_match": true,
+        "hit_at_1": true,
+        "hit_at_3": true,
+        "reciprocal_rank": 1.0,
+        "returned_count": 3,
+        "elapsed_seconds": 0.7213723750028294,
+        "error": null
+      }
+    }
+  ],
+  "metrics": {
+    "successful_queries": 5,
+    "failed_queries": 0,
+    "top1_category_matches": 4,
+    "hit_at_1_count": 4,
+    "hit_at_3_count": 5,
+    "top1_category_accuracy": 0.8,
+    "hit_rate_at_1": 0.8,
+    "hit_rate_at_3": 1.0,
+    "mrr": 0.9,
+    "average_elapsed_seconds": 0.7677535250026267,
+    "quality_denominator": 5,
+    "timing_denominator": 5
+  },
+  "errors": [],
+  "conclusions": [
+    "Технически выполнено 5 из 5 контрольных запросов.",
+    "Top-1 Category Accuracy = 4/5 = 0.800. Ориентир 0.800 достигнут.",
+    "Hit Rate@3 = 5/5 = 1.000. Ориентир 0.800 достигнут.",
+    "Hit Rate@1 = 4/5 = 0.800. MRR = 0.900 при знаменателе 5.",
+    "Среднее время успешного запроса: 0.768 с при знаменателе 5.",
+    "Пять контрольных запросов не являются оценкой качества промышленной RAG-системы.",
+    "Cosine score показывает сходство векторов и не переводится в вероятность или процент точности."
+  ]
+}

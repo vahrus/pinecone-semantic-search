@@ -1,0 +1,182 @@
+[
+  {
+    "id": "rag-001",
+    "text": "RAG позволяет языковой модели получать актуальную информацию из корпоративной базы знаний.",
+    "category": "rag",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "rag-002",
+    "text": "Семантический поиск находит документы по смыслу пользовательского запроса, даже если формулировки отличаются.",
+    "category": "rag",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "rag-003",
+    "text": "Векторные базы данных хранят числовые представления текстов и помогают находить релевантную информацию.",
+    "category": "rag",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "rag-004",
+    "text": "Корпоративный AI-ассистент может использовать внутренние регламенты и инструкции в качестве источника знаний.",
+    "category": "rag",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "rag-005",
+    "text": "Разделение больших документов на небольшие смысловые фрагменты помогает улучшить качество поиска релевантного контекста.",
+    "category": "rag",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "automation-001",
+    "text": "Автоматизация повторяющихся операций освобождает сотрудников от рутинной ручной работы.",
+    "category": "automation",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "automation-002",
+    "text": "Платформа n8n позволяет создавать рабочие процессы, связывающие различные приложения и сервисы.",
+    "category": "automation",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "automation-003",
+    "text": "Автоматическая обработка входящих заявок помогает сократить время их регистрации и распределения.",
+    "category": "automation",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "automation-004",
+    "text": "Роботизация бизнес-процессов уменьшает количество ошибок при переносе информации между системами.",
+    "category": "automation",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "automation-005",
+    "text": "Автоматические уведомления помогают сотрудникам своевременно реагировать на важные события и изменения статусов.",
+    "category": "automation",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "assistant-001",
+    "text": "Интеллектуальный чат-бот может консультировать клиентов круглосуточно без участия оператора.",
+    "category": "assistant",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "assistant-002",
+    "text": "AI-ассистент службы поддержки помогает пользователям находить решения типовых технических проблем.",
+    "category": "assistant",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "assistant-003",
+    "text": "Виртуальный помощник способен собирать первичную информацию о потребностях потенциального клиента.",
+    "category": "assistant",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "assistant-004",
+    "text": "Чат-бот может передавать сложные обращения специалисту, если не способен самостоятельно решить проблему.",
+    "category": "assistant",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "assistant-005",
+    "text": "Персональный AI-помощник может учитывать контекст предыдущих сообщений для более последовательного общения.",
+    "category": "assistant",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "integration-001",
+    "text": "API обеспечивает программное взаимодействие между различными информационными системами.",
+    "category": "integration",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "integration-002",
+    "text": "Webhook позволяет автоматически передавать уведомления при возникновении определённых событий.",
+    "category": "integration",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "integration-003",
+    "text": "Интеграция CRM и системы документооборота помогает синхронизировать сведения о клиентах и договорах.",
+    "category": "integration",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "integration-004",
+    "text": "REST API позволяет приложениям обмениваться структурированными данными через HTTP-запросы.",
+    "category": "integration",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "integration-005",
+    "text": "Очереди сообщений помогают организовать асинхронный обмен информацией между программными компонентами.",
+    "category": "integration",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "document-001",
+    "text": "Искусственный интеллект может извлекать реквизиты, суммы и даты из текстов договоров.",
+    "category": "document",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "document-002",
+    "text": "OCR преобразует изображения и отсканированные документы в машиночитаемый текст.",
+    "category": "document",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "document-003",
+    "text": "Автоматическая классификация документов помогает распределять файлы по соответствующим категориям.",
+    "category": "document",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "document-004",
+    "text": "Языковые модели могут формировать краткие резюме больших текстовых документов.",
+    "category": "document",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "document-005",
+    "text": "Автоматическое заполнение шаблонов сокращает время подготовки коммерческих предложений.",
+    "category": "document",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "analytics-001",
+    "text": "Автоматическое формирование отчётов помогает регулярно получать актуальные показатели бизнеса.",
+    "category": "analytics",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "analytics-002",
+    "text": "Аналитические панели позволяют визуализировать ключевые показатели эффективности компании.",
+    "category": "analytics",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "analytics-003",
+    "text": "Искусственный интеллект может помогать выявлять аномалии в больших массивах данных.",
+    "category": "analytics",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "analytics-004",
+    "text": "Анализ истории обращений клиентов позволяет выявлять наиболее распространённые проблемы.",
+    "category": "analytics",
+    "source": "avahrus_educational_dataset"
+  },
+  {
+    "id": "analytics-005",
+    "text": "Автоматизированный сбор статистики помогает оценивать результаты внедрения бизнес-процессов.",
+    "category": "analytics",
+    "source": "avahrus_educational_dataset"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "id": "query-001",
+    "query": "Как научить нейросеть отвечать по внутренним инструкциям компании?",
+    "expected_category": "rag",
+    "expected_ids": [
+      "rag-001",
+      "rag-004"
+    ]
+  },
+  {
+    "id": "query-002",
+    "query": "Как избавиться от ежедневных повторяющихся операций?",
+    "expected_category": "automation",
+    "expected_ids": [
+      "automation-001",
+      "automation-004"
+    ]
+  },
+  {
+    "id": "query-003",
+    "query": "Как организовать круглосуточное общение с клиентами?",
+    "expected_category": "assistant",
+    "expected_ids": [
+      "assistant-001"
+    ]
+  },
+  {
+    "id": "query-004",
+    "query": "Как наладить обмен информацией между разными программами?",
+    "expected_category": "integration",
+    "expected_ids": [
+      "integration-001",
+      "integration-004",
+      "integration-005"
+    ]
+  },
+  {
+    "id": "query-005",
+    "query": "Как автоматически извлекать информацию из договоров?",
+    "expected_category": "document",
+    "expected_ids": [
+      "document-001"
+    ]
+  }
+]
